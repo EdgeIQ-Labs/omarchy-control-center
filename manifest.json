@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.edgeiq-labs.omarchy-control-center",
+  "name": "Control Center",
+  "version": "1.0.0",
+  "author": "EdgeIQ-Labs",
+  "license": "MIT",
+  "description": "macOS-style control center with categorized toggles, expandable sub-panels, MPRIS media controls, and graceful integration with third-party Omarchy plugins.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "ControlCenter.qml"
+  },
+  "barWidget": {
+    "displayName": "Control Center",
+    "description": "A single dropdown that consolidates Wi-Fi, Bluetooth, DND, night light, stay-awake, reminders, screen recording, dictation, MPRIS media playback, and sub-panels for installed plugins (UFW, Lava Lamp, GPU, Workload, Network Scan, Wallpaper Manager, Radio Atlas).",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "settings": {
+      "securityLogScript": {
+        "type": "string",
+        "default": "",
+        "description": "Optional absolute path to a script that prints JSON {ufw_active, ufw_blocks, elastic_active, elastic_events} on stdout. Leave empty to hide the Security section."
+      }
+    }
+  }
+}
